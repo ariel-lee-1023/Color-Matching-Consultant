@@ -84,32 +84,32 @@ It always separates the three registers that get confused in color advice: **vis
 
 Ask a color question directly in a compatible project host or invoke `color-matching-art-consultant` by name. The consultant responds in the user's language unless another is requested. The skill itself is Markdown. Viewing an actual rendering, measuring contrast or verifying current standards requires the corresponding evidence or tools.
 
-#### Clone the repository
+### Clone the repository
 
-Run this from the directory where you want the checkout:
+Run these commands in the directory where you want the checkout.
 
 ```bash
 git clone https://github.com/ariel-lee-1023/Color-Matching-Consultant.git
 cd Color-Matching-Consultant
 ```
 
-#### Skill-directory hosts
+### Project discovery and manual installation
 
-Copy the inner `color-matching-art-consultant/` folder into the skill directory configured by your host, preserving its `SKILL.md` and `references/` together. The installed entrypoint should be `color-matching-art-consultant/SKILL.md` inside that location.
+Open the checkout in a host that supports project skills and symbolic links. The link `.agents/skills/color-matching-art-consultant` points to the repository root (`../..`). If you linked an earlier checkout’s inner folder, update your link to point to the root.
 
-For an existing installation, update that skill folder rather than nesting another copy inside it.
+For a manual installation, create a folder named `color-matching-art-consultant` in your host’s skills directory. Copy [SKILL.md](SKILL.md) and the entire [references/](references/) directory into it. For an existing installation, replace those two items in place.
 
-#### Upload-based hosts
+### Upload-based hosts
 
-From the repository root, package the same folder:
+From the repository root, package the committed skill and its references in a single folder named `color-matching-art-consultant`.
 
 ```bash
-zip -r color-matching-art-consultant.zip color-matching-art-consultant/
+git archive --format=zip --prefix=color-matching-art-consultant/ --output=color-matching-art-consultant.zip HEAD SKILL.md references/
 ```
 
-Import it using the host's current custom-skill upload instructions.
+Import the ZIP using the host’s custom-skill upload instructions.
 
-#### Any other LLM
+### Any other LLM
 
 Use the complete `SKILL.md` as the instruction text; its expert core is followed by the reference-loading guidance. Provide the reference files as attachments, retrieval documents, or context files so the model can consult them on demand.
 
@@ -132,76 +132,37 @@ flowchart TD
     accTitle: Repository structure and runtime loading
     accDescr: The canonical core routes to references, while supporting files and maintenance records have separate roles.
     root["Color-Matching-Consultant/"]
-    package --> core["color-matching-art-consultant/SKILL.md<br/>Reasoning core and loading triggers"]
-    core -->|Loads relevant depth| refs["color-matching-art-consultant/references/<br/>Runtime reference library"]
+    root --> core["SKILL.md<br/>Reasoning core and loading triggers"]
+    root --> refs["references/<br/>Runtime reference library"]
+    core -->|Loads on demand| refs
     root --> support0["AGENTS.md<br/>Project guidance"]
     root --> support1["LICENSE<br/>License"]
     root --> support2["fidelity-ledger/<br/>Source checks and validation"]
-    root --> package["color-matching-art-consultant/<br/>Canonical skill directory"]
     root --> alias0[".agents/skills/color-matching-art-consultant"]
-    alias0 -.->|Discovery alias| package
+    alias0 -.->|Relative symlink to root| root
     classDef runtime fill:#e0f2fe,stroke:#0369a1,color:#0c4a6e
     classDef support fill:#f1f5f9,stroke:#64748b,color:#334155
     class core,refs runtime
     class support0,support1,support2 support
 ```
 
-[Expert core](color-matching-art-consultant/SKILL.md) · [Reference library](color-matching-art-consultant/references/) · [Project guidance](AGENTS.md) · [Source checks](fidelity-ledger/coverage-audit.md) · [License](LICENSE).
+[Expert core](SKILL.md) · [Reference library](references/) · [Project guidance](AGENTS.md) · [Source checks](fidelity-ledger/coverage-audit.md) · [License](LICENSE) · [Notice](NOTICE.md)
 
-The map reflects the repository’s existing architecture. Runtime references and human-facing maintenance or learning records have different loading roles.
+The `Loading depth` table in [SKILL.md](SKILL.md) directs the agent to the relevant books for each request. Keep `references/` beside `SKILL.md` so links between the core and the nine guides resolve. The [maintenance records](fidelity-ledger/) stay outside the upload archive.
 
-### Repository structure
-
-```
-.
-├── README.md
-├── AGENTS.md                            ← default project role and working standards
-├── LICENSE
-├── NOTICE.md                            ← source attribution and licensing scope
-├── CHANGELOG.md
-├── .gitignore
-├── fidelity-ledger/                    ← maintainer records outside the installed skill
-└── color-matching-art-consultant/       ← the skill itself (upload this folder)
-    ├── SKILL.md                          ← expert core + task-triggered reference loading
-    └── references/                       ← deep content, loaded on demand
-        ├── reference-pigment-mixing.md
-        ├── reference-color-histories.md
-        ├── reference-perception-interaction.md
-        ├── reference-notation-measurement.md
-        ├── reference-harmony-palette.md
-        ├── reference-interface-color.md
-        ├── reference-color-information.md
-        ├── reference-color-attention.md
-        └── reference-design-color.md
-```
-
-This is the standard agent-skill layout — `SKILL.md` at the root of the skill folder, everything deep in `references/`:
-
-```
-$SKILLS_HOME/<library-name>/
-├── SKILL.md
-└── references/
-```
-
-`SKILL.md` opens with the consultant’s reasoning voice, followed by a `Loading depth` table. The deep content lives in nine companion reference files — one per source book — that the agent loads **only when a request needs that book's depth**. This is the progressive-disclosure pattern: small always-loaded file, heavy content on demand.
-
-> **Note:** `SKILL.md` points at the references by their `references/…` path, and the reference files cross-reference *each other* by bare filename. Keep all nine inside `references/`, and keep `references/` beside `SKILL.md`.
-
-#### The nine reference files
-
-All live in `references/`.
+### The nine reference files
 
 | File | Covers |
 |---|---|
-| `reference-pigment-mixing.md` | Named pigments and their biases, clean-vs-muddy secondaries, neutrals and darks, tints/shades/tones, per-medium behavior, controlled chart comparisons, eight subject studies |
-| `reference-color-histories.md` | ~75 situated color biographies across ten color families |
-| `reference-perception-interaction.md` | Paper exercises, afterimage, value deception, edge tests, apparent transparency, optical mixture and composition diagnostics |
-| `reference-notation-measurement.md` | The 10-hue wheel, value and chroma scales, true complementary pairs, area balance, estimating `H V/C` from a plain description, and when *not* to force notation |
-| `reference-harmony-palette.md` | Harmony families with build steps and watch-outs, proportion and accent ratios, warm-advance/cool-recede logic, mood associations framed as suggestive |
-| `reference-interface-color.md` | Accessibility, task attention, grouping and text contrast |
-| `reference-color-information.md` | Maps, data layers, ordered values and useful redundancy |
-| `reference-color-attention.md` | Focal points, stable codes and rank scales |
-| `reference-design-color.md` | Image and brand colors, lettering, tint families and reproduction |
+| [`reference-pigment-mixing.md`](references/reference-pigment-mixing.md) | Named pigments and their biases, clean-vs-muddy secondaries, neutrals and darks, tints/shades/tones, per-medium behavior, controlled chart comparisons, eight subject studies |
+| [`reference-color-histories.md`](references/reference-color-histories.md) | ~75 situated color biographies across ten color families |
+| [`reference-perception-interaction.md`](references/reference-perception-interaction.md) | Paper exercises, afterimage, value deception, edge tests, apparent transparency, optical mixture and composition diagnostics |
+| [`reference-notation-measurement.md`](references/reference-notation-measurement.md) | The 10-hue wheel, value and chroma scales, true complementary pairs, area balance, estimating `H V/C` from a plain description, and when *not* to force notation |
+| [`reference-harmony-palette.md`](references/reference-harmony-palette.md) | Harmony families with build steps and watch-outs, proportion and accent ratios, warm-advance/cool-recede logic, mood associations framed as suggestive |
+| [`reference-interface-color.md`](references/reference-interface-color.md) | Accessibility, task attention, grouping and text contrast |
+| [`reference-color-information.md`](references/reference-color-information.md) | Maps, data layers, ordered values and useful redundancy |
+| [`reference-color-attention.md`](references/reference-color-attention.md) | Focal points, stable codes and rank scales |
+| [`reference-design-color.md`](references/reference-design-color.md) | Image and brand colors, lettering, tint families and reproduction |
 
 ## Sources and their responsibilities
 

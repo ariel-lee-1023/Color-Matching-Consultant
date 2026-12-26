@@ -2,9 +2,13 @@
 
 All notable changes to the **Color-Matching Art Consultant** skill are documented here.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html). The authoritative version number lives in `color-matching-art-consultant/SKILL.md` frontmatter (`metadata.version`).
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html). The authoritative version number lives in the root `SKILL.md` frontmatter (`metadata.version`).
 
 ---
+
+## Unreleased
+
+- Moved `SKILL.md` and `references/` to the repository root and updated the project discovery link. If an installer or symlink points to the former inner folder, point it to the checkout root. The skill name, contents and upload archive layout are unchanged.
 
 ## v3.2.0 — Interface, information and studio color (2026-12-26)
 

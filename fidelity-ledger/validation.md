@@ -1,8 +1,12 @@
 # Validation · 3.2.0
 
-## Scope and structure
+## Repository layout after 3.2.0
 
-The packaged skill remains in `color-matching-art-consultant/`. The discovery alias resolves to that one folder. The frontmatter slug, directory and alias agree. All nine references appear in the loading table and metadata, with one primary task row each. Local Markdown paths, section fragments and the cross-file section references in the existing guides resolve. The README diagrams were matched to the actual runtime layout, source roles and workflow in source form. All three diagrams also rendered in a local Mermaid 11 check. Separate Books-to-Skill-Refs scans of the core and reference directory produced no injection-pattern findings.
+The [core](../SKILL.md) and [nine references](../references/) now live at the repository root. The project symlink `.agents/skills/color-matching-art-consultant` resolves to that root. The upload archive retains the skill name as its top-level directory. The ten runtime files are byte-for-byte identical to 3.2.0.
+
+## Checks recorded for 3.2.0
+
+The original checks used the nested package layout. All nine references appear in the loading table and metadata, with one primary task row each. Local Markdown paths, section fragments and the cross-file section references in the existing guides resolve. The README diagrams were matched to the actual runtime layout, source roles and workflow in source form. All three diagrams also rendered in a local Mermaid 11 check. Separate Books-to-Skill-Refs scans of the core and reference directory produced no injection-pattern findings.
 
 The generic nested `validate_library.py` check is **not a pass**. It found the nine references and their routes, then reported 27 incompatible heading checks. Its default template requires Mental Model, Frameworks & Structure and Key Takeaways in each book file. This package uses named topical sections, numbered where appropriate, and local contents links. Imposing the generic template would change the established module organization. The native checks above validate this package's actual contract. The source selections and limits are in the [source audit](coverage-audit.md).
 
