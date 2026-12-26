@@ -1,0 +1,719 @@
+{
+  "sources": {
+    "albers": {
+      "lines": 5427,
+      "output_budget": 2400,
+      "input_estimate": 55022,
+      "markdown_sha256": "05b3c49aa56ebbcdf70af4e7739a9ceb37da2a321a86cf60039ce0957dbce1a3",
+      "pdf_sha256": "2f1a82ae337c16b510d9decb2790eda55c2c8b9b54ee4c3fe808a2a05e39e002",
+      "pdf_leaves": 210
+    },
+    "knaflic": {
+      "lines": 5205,
+      "output_budget": 1100,
+      "input_estimate": 100488,
+      "markdown_sha256": "18de9eead9a3ca6ab63dc6cb56bab87668ebef474fad338fde68fe78fe091931",
+      "pdf_sha256": "0b0fc994f61f2ba95f6748e8969d5de835cede87b0a251f9d8780ea6bfc184ad",
+      "pdf_leaves": 284
+    },
+    "rogers": {
+      "lines": 20514,
+      "output_budget": 1100,
+      "input_estimate": 505155,
+      "markdown_sha256": "e6ec5c9ae715fb174a743149e4c4e0b95f1d530feba6903114c847b0ac16211a",
+      "pdf_sha256": "62a8d174db4c7edcfdd5a388cdedbd1fad268331935f31b318991b17e69126c3",
+      "pdf_leaves": 716
+    },
+    "sidaway": {
+      "lines": 7168,
+      "output_budget": 3400,
+      "input_estimate": 53368,
+      "markdown_sha256": "5aa017efa4923b89a6c77a093ed45685e729611564b8039b9f823f17c6168628",
+      "pdf_sha256": "7632a8e078a2e5f80267217aef953c07520255948a0483ae753e723c3c0b6962",
+      "pdf_leaves": 148
+    },
+    "tufte": {
+      "lines": 1503,
+      "output_budget": 1100,
+      "input_estimate": 53292,
+      "markdown_sha256": "941947f4ed6725e1b64237aef0c5b4387e3b9069ae66f04c07d000e723f3268d",
+      "pdf_sha256": "a1b0259ce62c81d1d6351cd133cf7434758d4171d4fa92fd807bc83f059571d4",
+      "pdf_leaves": 127
+    },
+    "williams": {
+      "lines": 10546,
+      "output_budget": 1100,
+      "input_estimate": 133807,
+      "markdown_sha256": "2e631acca8e24b7520323e97739196b27c47a140ae07529822a5916bce4213c4",
+      "pdf_sha256": "5605f92b6608b3195b286ab0101a0dd763bc691dd27badfbb9dbf8d3fd6500e7",
+      "pdf_leaves": 244
+    }
+  },
+  "reads": [
+    {
+      "source": "rogers",
+      "start": 1084,
+      "end": 1136,
+      "tokens": 1733,
+      "reason": "Access, salience, perception and search."
+    },
+    {
+      "source": "rogers",
+      "start": 3504,
+      "end": 3509,
+      "tokens": 89,
+      "reason": "Access, salience, perception and search."
+    },
+    {
+      "source": "rogers",
+      "start": 3694,
+      "end": 3704,
+      "tokens": 671,
+      "reason": "Access, salience, perception and search."
+    },
+    {
+      "source": "rogers",
+      "start": 3796,
+      "end": 3840,
+      "tokens": 846,
+      "reason": "Access, salience, perception and search."
+    },
+    {
+      "source": "rogers",
+      "start": 13650,
+      "end": 13656,
+      "tokens": 560,
+      "reason": "Audit of concrete design and WCAG scope."
+    },
+    {
+      "source": "rogers",
+      "start": 17816,
+      "end": 17847,
+      "tokens": 812,
+      "reason": "Audit of concrete design and WCAG scope."
+    },
+    {
+      "source": "knaflic",
+      "start": 2117,
+      "end": 2122,
+      "tokens": 263,
+      "reason": "Attention, encoding, recognition, accessibility and brand conflicts."
+    },
+    {
+      "source": "knaflic",
+      "start": 2163,
+      "end": 2184,
+      "tokens": 580,
+      "reason": "Attention, encoding, recognition, accessibility and brand conflicts."
+    },
+    {
+      "source": "knaflic",
+      "start": 2285,
+      "end": 2287,
+      "tokens": 60,
+      "reason": "Attention, encoding, recognition, accessibility and brand conflicts."
+    },
+    {
+      "source": "knaflic",
+      "start": 2439,
+      "end": 2456,
+      "tokens": 727,
+      "reason": "Attention, encoding, recognition, accessibility and brand conflicts."
+    },
+    {
+      "source": "knaflic",
+      "start": 2485,
+      "end": 2493,
+      "tokens": 286,
+      "reason": "Attention, encoding, recognition, accessibility and brand conflicts."
+    },
+    {
+      "source": "knaflic",
+      "start": 2501,
+      "end": 2526,
+      "tokens": 868,
+      "reason": "Attention, encoding, recognition, accessibility and brand conflicts."
+    },
+    {
+      "source": "knaflic",
+      "start": 2535,
+      "end": 2537,
+      "tokens": 111,
+      "reason": "Attention, encoding, recognition, accessibility and brand conflicts."
+    },
+    {
+      "source": "knaflic",
+      "start": 2559,
+      "end": 2570,
+      "tokens": 338,
+      "reason": "Attention, encoding, recognition, accessibility and brand conflicts."
+    },
+    {
+      "source": "knaflic",
+      "start": 937,
+      "end": 945,
+      "tokens": 241,
+      "reason": "Audit of heatmap precision and relegating context."
+    },
+    {
+      "source": "knaflic",
+      "start": 2730,
+      "end": 2732,
+      "tokens": 43,
+      "reason": "Audit of heatmap precision and relegating context."
+    },
+    {
+      "source": "knaflic",
+      "start": 2283,
+      "end": 2283,
+      "tokens": 100,
+      "reason": "Scope of selective emphasis and inspection method."
+    },
+    {
+      "source": "knaflic",
+      "start": 2312,
+      "end": 2312,
+      "tokens": 46,
+      "reason": "Scope of selective emphasis and inspection method."
+    },
+    {
+      "source": "knaflic",
+      "start": 2335,
+      "end": 2342,
+      "tokens": 147,
+      "reason": "Scope of selective emphasis and inspection method."
+    },
+    {
+      "source": "knaflic",
+      "start": 2494,
+      "end": 2500,
+      "tokens": 170,
+      "reason": "Scope of selective emphasis and inspection method."
+    },
+    {
+      "source": "tufte",
+      "start": 880,
+      "end": 889,
+      "tokens": 696,
+      "reason": "Color functions, coding, labels, context shifts and redundancy."
+    },
+    {
+      "source": "tufte",
+      "start": 899,
+      "end": 912,
+      "tokens": 747,
+      "reason": "Color functions, coding, labels, context shifts and redundancy."
+    },
+    {
+      "source": "tufte",
+      "start": 940,
+      "end": 942,
+      "tokens": 128,
+      "reason": "Color functions, coding, labels, context shifts and redundancy."
+    },
+    {
+      "source": "tufte",
+      "start": 963,
+      "end": 966,
+      "tokens": 108,
+      "reason": "Color functions, coding, labels, context shifts and redundancy."
+    },
+    {
+      "source": "tufte",
+      "start": 979,
+      "end": 984,
+      "tokens": 699,
+      "reason": "Color functions, coding, labels, context shifts and redundancy."
+    },
+    {
+      "source": "tufte",
+      "start": 992,
+      "end": 995,
+      "tokens": 362,
+      "reason": "Color functions, coding, labels, context shifts and redundancy."
+    },
+    {
+      "source": "tufte",
+      "start": 1004,
+      "end": 1028,
+      "tokens": 679,
+      "reason": "Color functions, coding, labels, context shifts and redundancy."
+    },
+    {
+      "source": "tufte",
+      "start": 685,
+      "end": 692,
+      "tokens": 334,
+      "reason": "Audit of layered and repeated fields."
+    },
+    {
+      "source": "tufte",
+      "start": 876,
+      "end": 877,
+      "tokens": 90,
+      "reason": "Audit of layered and repeated fields."
+    },
+    {
+      "source": "williams",
+      "start": 4176,
+      "end": 4740,
+      "tokens": 2454,
+      "reason": "Palette choice and reproduction. Relevant lines from scan tables."
+    },
+    {
+      "source": "williams",
+      "start": 4776,
+      "end": 4793,
+      "tokens": 242,
+      "reason": "Audit of identity and contrast."
+    },
+    {
+      "source": "williams",
+      "start": 4091,
+      "end": 4114,
+      "tokens": 93,
+      "reason": "Audit of identity and contrast."
+    },
+    {
+      "source": "tufte",
+      "start": 891,
+      "end": 898,
+      "tokens": 382,
+      "reason": "Imhof and screen exceptions."
+    },
+    {
+      "source": "tufte",
+      "start": 955,
+      "end": 961,
+      "tokens": 408,
+      "reason": "Imhof and screen exceptions."
+    },
+    {
+      "source": "tufte",
+      "start": 1029,
+      "end": 1032,
+      "tokens": 305,
+      "reason": "Imhof and screen exceptions."
+    },
+    {
+      "source": "rogers",
+      "start": 17848,
+      "end": 17862,
+      "tokens": 420,
+      "reason": "Extending POUR beyond contrast."
+    },
+    {
+      "source": "williams",
+      "start": 5918,
+      "end": 5933,
+      "tokens": 171,
+      "reason": "Additional audit of background and stock"
+    },
+    {
+      "source": "tufte",
+      "start": 890,
+      "end": 890,
+      "tokens": 224,
+      "reason": "Imhof contrast rule."
+    },
+    {
+      "source": "sidaway",
+      "start": 124,
+      "end": 268,
+      "tokens": 811,
+      "reason": "How charts are constructed and mixed."
+    },
+    {
+      "source": "sidaway",
+      "start": 2151,
+      "end": 2277,
+      "tokens": 692,
+      "reason": "How charts are constructed and mixed."
+    },
+    {
+      "source": "sidaway",
+      "start": 934,
+      "end": 1008,
+      "tokens": 620,
+      "reason": "Pigment diagnostics and limited palette."
+    },
+    {
+      "source": "sidaway",
+      "start": 1084,
+      "end": 1125,
+      "tokens": 294,
+      "reason": "Pigment diagnostics and limited palette."
+    },
+    {
+      "source": "sidaway",
+      "start": 1192,
+      "end": 1211,
+      "tokens": 148,
+      "reason": "Pigment diagnostics and limited palette."
+    },
+    {
+      "source": "sidaway",
+      "start": 1387,
+      "end": 1428,
+      "tokens": 349,
+      "reason": "Pigment diagnostics and limited palette."
+    },
+    {
+      "source": "sidaway",
+      "start": 1476,
+      "end": 1499,
+      "tokens": 230,
+      "reason": "Pigment diagnostics and limited palette."
+    },
+    {
+      "source": "sidaway",
+      "start": 2027,
+      "end": 2147,
+      "tokens": 1059,
+      "reason": "Pigment diagnostics and limited palette."
+    },
+    {
+      "source": "sidaway",
+      "start": 2278,
+      "end": 6339,
+      "tokens": 8792,
+      "reason": "Selective watchpoint read across chart range. Only OCR lines ≥51 characters, excluding key boilerplate. Full spreads inspected visually, selected keys at larger scale."
+    },
+    {
+      "source": "sidaway",
+      "start": 1555,
+      "end": 1575,
+      "tokens": 187,
+      "reason": "Audit of names and substitutes."
+    },
+    {
+      "source": "sidaway",
+      "start": 1706,
+      "end": 1728,
+      "tokens": 228,
+      "reason": "Audit of names and substitutes."
+    },
+    {
+      "source": "sidaway",
+      "start": 6370,
+      "end": 6710,
+      "tokens": 2012,
+      "reason": "Subject mixes, key and lighting."
+    },
+    {
+      "source": "sidaway",
+      "start": 1128,
+      "end": 1148,
+      "tokens": 186,
+      "reason": "Additional audit of pastel numbering and pigment grades."
+    },
+    {
+      "source": "sidaway",
+      "start": 1730,
+      "end": 1775,
+      "tokens": 478,
+      "reason": "Additional audit of pastel numbering and pigment grades."
+    },
+    {
+      "source": "albers",
+      "start": 648,
+      "end": 691,
+      "tokens": 464,
+      "reason": "Exercises and conditions."
+    },
+    {
+      "source": "albers",
+      "start": 723,
+      "end": 778,
+      "tokens": 281,
+      "reason": "Exercises and conditions."
+    },
+    {
+      "source": "albers",
+      "start": 960,
+      "end": 1007,
+      "tokens": 474,
+      "reason": "Exercises and conditions."
+    },
+    {
+      "source": "albers",
+      "start": 1123,
+      "end": 1171,
+      "tokens": 375,
+      "reason": "Exercises and conditions."
+    },
+    {
+      "source": "albers",
+      "start": 1192,
+      "end": 1262,
+      "tokens": 508,
+      "reason": "Exercises and conditions."
+    },
+    {
+      "source": "albers",
+      "start": 1263,
+      "end": 1307,
+      "tokens": 361,
+      "reason": "Exercises and conditions."
+    },
+    {
+      "source": "albers",
+      "start": 1332,
+      "end": 1373,
+      "tokens": 373,
+      "reason": "Exercises and conditions."
+    },
+    {
+      "source": "albers",
+      "start": 1569,
+      "end": 1615,
+      "tokens": 246,
+      "reason": "Exercises and conditions."
+    },
+    {
+      "source": "albers",
+      "start": 1689,
+      "end": 1736,
+      "tokens": 513,
+      "reason": "Exercises and conditions."
+    },
+    {
+      "source": "albers",
+      "start": 1856,
+      "end": 1911,
+      "tokens": 401,
+      "reason": "Exercises and conditions."
+    },
+    {
+      "source": "albers",
+      "start": 1954,
+      "end": 2003,
+      "tokens": 351,
+      "reason": "Exercises and conditions."
+    },
+    {
+      "source": "albers",
+      "start": 2241,
+      "end": 2291,
+      "tokens": 454,
+      "reason": "Exercises and conditions."
+    },
+    {
+      "source": "albers",
+      "start": 2970,
+      "end": 3063,
+      "tokens": 725,
+      "reason": "Exercises and conditions."
+    },
+    {
+      "source": "sidaway",
+      "start": 1149,
+      "end": 1170,
+      "tokens": 166,
+      "reason": "Audit of manufacturer pastel numbers."
+    },
+    {
+      "source": "albers",
+      "start": 910,
+      "end": 959,
+      "tokens": 412,
+      "reason": "Specific demonstration conditions and plate cues."
+    },
+    {
+      "source": "albers",
+      "start": 1374,
+      "end": 1413,
+      "tokens": 277,
+      "reason": "Specific demonstration conditions and plate cues."
+    },
+    {
+      "source": "albers",
+      "start": 1520,
+      "end": 1568,
+      "tokens": 413,
+      "reason": "Specific demonstration conditions and plate cues."
+    },
+    {
+      "source": "albers",
+      "start": 2088,
+      "end": 2138,
+      "tokens": 420,
+      "reason": "Specific demonstration conditions and plate cues."
+    },
+    {
+      "source": "albers",
+      "start": 3064,
+      "end": 3109,
+      "tokens": 447,
+      "reason": "Specific demonstration conditions and plate cues."
+    },
+    {
+      "source": "albers",
+      "start": 3565,
+      "end": 3595,
+      "tokens": 157,
+      "reason": "Specific demonstration conditions and plate cues."
+    },
+    {
+      "source": "albers",
+      "start": 3726,
+      "end": 3782,
+      "tokens": 343,
+      "reason": "Specific demonstration conditions and plate cues."
+    },
+    {
+      "source": "albers",
+      "start": 3833,
+      "end": 3869,
+      "tokens": 220,
+      "reason": "Specific demonstration conditions and plate cues."
+    },
+    {
+      "source": "albers",
+      "start": 4200,
+      "end": 4219,
+      "tokens": 68,
+      "reason": "Specific demonstration conditions and plate cues."
+    },
+    {
+      "source": "albers",
+      "start": 4298,
+      "end": 4359,
+      "tokens": 457,
+      "reason": "Specific demonstration conditions and plate cues."
+    },
+    {
+      "source": "albers",
+      "start": 4659,
+      "end": 4690,
+      "tokens": 236,
+      "reason": "Specific demonstration conditions and plate cues."
+    },
+    {
+      "source": "albers",
+      "start": 5212,
+      "end": 5243,
+      "tokens": 172,
+      "reason": "Specific demonstration conditions and plate cues."
+    },
+    {
+      "source": "albers",
+      "start": 5266,
+      "end": 5294,
+      "tokens": 122,
+      "reason": "Specific demonstration conditions and plate cues."
+    },
+    {
+      "source": "albers",
+      "start": 446,
+      "end": 489,
+      "tokens": 336,
+      "reason": "Audit of pedagogy and measured gradients."
+    },
+    {
+      "source": "albers",
+      "start": 5080,
+      "end": 5134,
+      "tokens": 439,
+      "reason": "Audit of pedagogy and measured gradients."
+    },
+    {
+      "source": "albers",
+      "start": 779,
+      "end": 831,
+      "tokens": 475,
+      "reason": "Comparisons, transformation, quantity, warmth and critical reproduction."
+    },
+    {
+      "source": "albers",
+      "start": 1616,
+      "end": 1664,
+      "tokens": 494,
+      "reason": "Comparisons, transformation, quantity, warmth and critical reproduction."
+    },
+    {
+      "source": "albers",
+      "start": 1737,
+      "end": 1781,
+      "tokens": 419,
+      "reason": "Comparisons, transformation, quantity, warmth and critical reproduction."
+    },
+    {
+      "source": "albers",
+      "start": 1912,
+      "end": 1953,
+      "tokens": 240,
+      "reason": "Comparisons, transformation, quantity, warmth and critical reproduction."
+    },
+    {
+      "source": "albers",
+      "start": 2880,
+      "end": 2923,
+      "tokens": 390,
+      "reason": "Comparisons, transformation, quantity, warmth and critical reproduction."
+    },
+    {
+      "source": "albers",
+      "start": 357,
+      "end": 368,
+      "tokens": 221,
+      "reason": "Comparisons, transformation, quantity, warmth and critical reproduction."
+    },
+    {
+      "source": "albers",
+      "start": 4446,
+      "end": 4478,
+      "tokens": 332,
+      "reason": "Comparisons, transformation, quantity, warmth and critical reproduction."
+    },
+    {
+      "source": "albers",
+      "start": 5043,
+      "end": 5077,
+      "tokens": 254,
+      "reason": "Comparisons, transformation, quantity, warmth and critical reproduction."
+    },
+    {
+      "source": "albers",
+      "start": 5187,
+      "end": 5211,
+      "tokens": 87,
+      "reason": "Comparisons, transformation, quantity, warmth and critical reproduction."
+    },
+    {
+      "source": "albers",
+      "start": 3596,
+      "end": 3611,
+      "tokens": 21,
+      "reason": "Plate checks and change of equal steps."
+    },
+    {
+      "source": "albers",
+      "start": 3670,
+      "end": 3694,
+      "tokens": 100,
+      "reason": "Plate checks and change of equal steps."
+    },
+    {
+      "source": "albers",
+      "start": 3973,
+      "end": 3996,
+      "tokens": 78,
+      "reason": "Plate checks and change of equal steps."
+    },
+    {
+      "source": "albers",
+      "start": 4173,
+      "end": 4199,
+      "tokens": 113,
+      "reason": "Plate checks and change of equal steps."
+    },
+    {
+      "source": "albers",
+      "start": 5135,
+      "end": 5186,
+      "tokens": 389,
+      "reason": "Plate checks and change of equal steps."
+    }
+  ]
+}

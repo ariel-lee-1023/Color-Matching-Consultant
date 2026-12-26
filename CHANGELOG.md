@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
+## v3.2.0 — Interface, information and studio color (2026-12-26)
+
+- Added four task-triggered references for accessibility and visual search, map and scale encoding, chart emphasis, and print and identity palettes.
+- Extended Albers’s paper exercises with controls, physical reveals, edge tests, optical mixing, transformation and apparent depth. Distinguished close-value contrast from neighboring hues that can lose a boundary.
+- Rebuilt the Sidaway mixing guide around the illustrated chart keys, all seven media, the four-step lightening comparisons and eight subject studies. Corrected the recommendation of cerulean as a general cure for granulation and the blanket avoidance of black.
+- Qualified two older shortcuts about wheel opposites and buzzing edges. Updated the consultant’s decision process and README diagrams. Kept the nested package, discovery alias, existing reference paths and response-language convention. Added maintainer records outside the runtime.
+
 ## v3.1.1 — Installation and contextual reference rules (2026-09-09)
 
 - Fixed clone/copy working directories and documented the installed entrypoint.

@@ -69,8 +69,8 @@ The hue circle has **five principal hues** and **five intermediates** made by mi
 
 ## §7. Complementaries, balance, and area
 
-- **True complements** are the pairs joined by a straight line through the neutral center; mixed, they balance to gray (Munsell, Ch. III). The five opposite pairs are: **R ↔ BG, Y ↔ PB, G ↔ RP, B ↔ YR, P ↔ GY.**
-- Munsell insists the old **red-yellow-blue "primary"** scheme is a false basis: the true fundamental sensations are **red, green, and violet-blue**, and the R-Y-B wheel wrongly makes green the complement of red, etc. (Munsell, appendices to Ch. III & IV). Practical use: when you need a genuine neutralizing complement, reach for the pair that actually balances to gray (e.g. red ↔ blue-green), not the school-taught "red ↔ green."
+- **Complements in this system** lie on a line through the neutral center and can balance to gray at suitable proportions (Munsell, Ch. III). The five opposite pairs are: **R ↔ BG, Y ↔ PB, G ↔ RP, B ↔ YR, P ↔ GY.**
+- Munsell insists the old **red-yellow-blue "primary"** scheme is a false basis: the true fundamental sensations are **red, green, and violet-blue**, and the R-Y-B wheel wrongly makes green the complement of red, etc. (Munsell, appendices to Ch. III & IV). This is a claim about the chosen system. Opposites on a diagram alone cannot specify a neutral mixture of two actual paints.
 - **Balance by area.** When two colors are unequal in chroma or value, you can still balance them by using **more of the weaker one** — a small patch of strong color balances a large field of weak color (Munsell, Ch. III, the buttercup-and-violet). This is the measurement-side basis for the parent skill's accent-proportion logic and matches Albers's quantity effect (`reference-perception-interaction.md` §8) and Sutton's accent ratios (`reference-harmony-palette.md`).
 
 ## §8. Estimating `H V/C` from a plain description

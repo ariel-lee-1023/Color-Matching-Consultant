@@ -1,0 +1,50 @@
+{
+  "albers": {
+    "unique_lines": 1818,
+    "repeated_lines": 0,
+    "input_tokens": 13658,
+    "unresolved": [],
+    "coverage_fraction": 0.33499170812603646,
+    "budget_alert": true
+  },
+  "knaflic": {
+    "unique_lines": 128,
+    "repeated_lines": 0,
+    "input_tokens": 3980,
+    "unresolved": [],
+    "coverage_fraction": 0.024591738712776177,
+    "budget_alert": false
+  },
+  "rogers": {
+    "unique_lines": 169,
+    "repeated_lines": 0,
+    "input_tokens": 5131,
+    "unresolved": [],
+    "coverage_fraction": 0.008238276299112801,
+    "budget_alert": true
+  },
+  "sidaway": {
+    "unique_lines": 5132,
+    "repeated_lines": 0,
+    "input_tokens": 16252,
+    "unresolved": [],
+    "coverage_fraction": 0.7159598214285714,
+    "budget_alert": true
+  },
+  "tufte": {
+    "unique_lines": 96,
+    "repeated_lines": 0,
+    "input_tokens": 5162,
+    "unresolved": [],
+    "coverage_fraction": 0.06387225548902195,
+    "budget_alert": true
+  },
+  "williams": {
+    "unique_lines": 623,
+    "repeated_lines": 0,
+    "input_tokens": 2960,
+    "unresolved": [],
+    "coverage_fraction": 0.05907453062772615,
+    "budget_alert": false
+  }
+}

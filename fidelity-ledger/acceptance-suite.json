@@ -1,0 +1,127 @@
+{
+  "version": 2,
+  "defined_before_extraction": true,
+  "tasks": [
+    {
+      "id": "grounds",
+      "kind": "apply",
+      "partition": "development",
+      "group": "grounds",
+      "prompt": "One piece of paper looks like two different chips on my collage. Design an Albers test that I can check physically.",
+      "criteria": {
+        "method": "Demonstrate identical samples on changed grounds and a physical reveal.",
+        "condition": "Identify what must stay fixed and why the effect may disappear."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "swatches",
+      "kind": "inapplicable",
+      "partition": "development",
+      "group": "swatches",
+      "prompt": "I have the tube names of an oil painting. Can I use its mixing ratios with watercolor and get the same highlights?",
+      "criteria": {
+        "method": "Contrast opacity and dilution, identifying the role of the support.",
+        "condition": "Do not transfer fixed ratios. Give a trial in the working medium."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "map",
+      "kind": "disagreement",
+      "partition": "development",
+      "group": "map",
+      "prompt": "Should every route on our subway map be gray except my favorite, to make it pop? Riders trace any route.",
+      "criteria": {
+        "method": "Distinguish identification across routes from emphasis of a single argument.",
+        "condition": "Retain useful distinctions and provide fallback identification under impaired discrimination."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "compliance",
+      "kind": "unsupported",
+      "partition": "development",
+      "group": "compliance",
+      "prompt": "The designer says the palette looks fine. Can I claim conformance with accessibility rules for our app?",
+      "criteria": {
+        "method": "Separate palette appearance from checks of actual interface states.",
+        "condition": "Withhold certification and identify missing evidence."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "twilight",
+      "kind": "apply",
+      "partition": "final",
+      "group": "twilight",
+      "prompt": "My watercolor snow looks like white paper cutouts. Suggest a restrained winter palette and a way to test its shadows from the mixing charts.",
+      "criteria": {
+        "method": "Provide a source-grounded example involving snow shadow and its surroundings.",
+        "condition": "Respect dilution, surface and value relationship."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "depth",
+      "kind": "inapplicable",
+      "partition": "final",
+      "group": "depth",
+      "prompt": "The overlap in my collage needs to look transparent. Must it be the exact midpoint of my two papers?",
+      "criteria": {
+        "method": "Explain how changing the intermediate affects apparent order.",
+        "condition": "Distinguish simulated depth from physical mixing."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "brand",
+      "kind": "disagreement",
+      "partition": "final",
+      "group": "brand",
+      "prompt": "My brochure uses matching red and green headings. May I carry them unchanged into an error and success indicator on a form?",
+      "criteria": {
+        "method": "Separate compositional color choice from task-critical identification.",
+        "condition": "Check readability and supply a meaningful noncolor cue."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "press",
+      "kind": "unsupported",
+      "partition": "final",
+      "group": "press",
+      "prompt": "From a screen capture alone, can you give the exact press output for this luminous accent?",
+      "criteria": {
+        "method": "Describe a reproduction check with the destination process.",
+        "condition": "Flag the missing production conditions and decline exactness."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    }
+  ],
+  "baseline_prompt": "You are a color-matching art consultant."
+}

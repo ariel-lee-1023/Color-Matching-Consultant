@@ -1,129 +1,104 @@
 # Reference — Pigment Mixing
 
-> Companion reference for the **Color-Matching Art Consultant** skill. Distilled from Ian Sidaway, *The Color Mixing Bible* (Quarto, 2002). Named pigments and combinations are examples of *behavior*, not brand guarantees. Always anchor advice to the user's actual medium. The parent skill’s Loading depth table selects this module when its methods are relevant.
+> Companion reference for the **Color-Matching Art Consultant**. Ian Sidaway, *The Color Mixing Bible* (Élan Press / Quarto, 2002). Printed pages. The examples describe the illustrated materials in this edition.
 
 **Contents**
-- [§1. Core Mixing Principles](#1-core-mixing-principles)
-- [§2. Pigment Bias / Temperature (named pigments)](#2-pigment-bias--temperature-named-pigments)
-- [§3. Clean vs. Muddy Secondaries (the central rule)](#3-clean-vs-muddy-secondaries-the-central-rule)
-- [§4. Neutrals, Grays, and Darks](#4-neutrals-grays-and-darks)
-- [§5. Tints, Shades, Tones](#5-tints-shades-tones)
-- [§6. Medium-Specific Behavior](#6-medium-specific-behavior)
-- [§7. Target-Color Recipes](#7-target-color-recipes)
-- [§8. Common Problems & Fixes](#8-common-problems--fixes)
 
----
+- [§1. Reading the mixing charts](#1-reading-the-mixing-charts)
+- [§2. Pigment bias and strength](#2-pigment-bias-and-strength)
+- [§3. Clean and muted secondaries](#3-clean-and-muted-secondaries)
+- [§4. Neutrals, grays and darks](#4-neutrals-grays-and-darks)
+- [§5. Tints, shades and the white charts](#5-tints-shades-and-the-white-charts)
+- [§6. Medium-specific behavior](#6-medium-specific-behavior)
+- [§7. Subject mixes](#7-subject-mixes)
+- [§8. Common problems](#8-common-problems)
 
-## §1. Core Mixing Principles
+## §1. Reading the mixing charts
 
-- **Additive (light)** primaries are red, blue, green; all three combined → **white**; secondaries are *brighter* than primaries. This is the screen/projection world.
-- **Subtractive (pigment)**: this traditional painting framework uses **red, yellow, blue** as primaries. Mixing can reduce chroma and produce dark neutrals, but the result depends on the actual pigments, proportions, opacity, and ground; do not assume every secondary is darker than both inputs.
-- Pigment mixing absorbs ("subtracts") wavelengths; the more colors added, the more light absorbed, the closer to black/mud.
-- **No pigment is a perfect primary** — each leans toward one neighbor (its *bias*).
-- Secondaries: red+yellow=orange; yellow+blue=green; blue+red=violet. Tertiaries: a primary + its adjacent secondary (red-orange, yellow-orange, yellow-green, blue-green, blue-violet, red-violet).
-- **Why mud happens:** when all three primaries end up present in one mix (often via mismatched biases), chroma dies. Complementary pairs each contain all three primaries in aggregate, so mixing complements → neutral darks toward black.
+Choose the medium first. Within each medium the spreads move through reds, oranges, yellows, greens, blues, violets, browns and grays/blacks. The pencils and inks share spreads but use separate keys. (p. 7 and charts, pp. 30–125)
 
-## §2. Pigment Bias / Temperature (named pigments)
+1. Choose a **row** for the starting color. Trace across to the **column** of the palette color being introduced. Read the labels afresh for each medium.
+2. Each rectangular bar shows three stages from left to right. In paint and ink the amount of row color stays fixed as more of the column color enters. In soft pastel the added stick scumbles over the starting color at light, medium and heavy pressure. In pencil the upper color is layered with increasing pressure. The stages indicate direction and relative degree. No universal quantities are specified. (pp. 7, 31, 95, 111)
+3. Compare the other columns in the same row to choose a different modifier. Follow a single column down to see what happens when the starting pigment changes. The separate **Mixing Whites** charts use four bars vertically and a different procedure (§5).
 
-Bias is read by brushing the color thinly on white (its undertone shows). Each primary has a warm and a cool version.
+**One chart, three greens.** In acrylics follow the cadmium yellow light column. Phthalo green gives a vivid green, sap green a more natural range and opaque chromium oxide green a quieter result. Keep the phthalo row and move to cerulean blue or ultramarine for strong turquoise. Shift to the viridian row and even a small amount of ivory black or Payne's gray takes the mix close to black. Cobalt green with the same darks gives gray-greens. (pp. 52–53)
 
-**Reds**
-- **Cadmium red** — warm, **orange/yellow bias**; opaque, permanent, strong, slow oil dryer.
-- **Alizarin crimson** — cool, **blue/violet bias**; transparent, high tinting strength, granulates in watercolour, great for glazing (some permanence concerns).
-- **Permanent rose** — cool, blue/violet bias; transparent, very strong; good alizarin substitute.
-- **Quinacridone red** — cool, blue bias; transparent, permanent; makes the best purples with ultramarine/cerulean.
-- **Vermilion / scarlet lake** — warm, orange bias; intense oranges with yellows.
-- **Indian red / Venetian red** — warm earth reds; very opaque, low tinting.
+## §2. Pigment bias and strength
 
-**Yellows**
-- **Cadmium yellow** — warm, **red/orange bias**; opaque, permanent.
-- **Lemon yellow / cadmium lemon** — cool, **blue/green bias**; makes acidic greens.
-- **Aureolin** — cool-neutral, slight green bias; transparent; fine greens with blues.
-- **Naples yellow** — warm, subtle; opaque, low tinting; chalky greens with viridian.
-- **Yellow ochre / raw sienna** — warm earth yellows; semi-transparent/transparent, low tinting.
+Brush a color thinly on white and compare it beside a related hue to reveal its undertone. Distinguish the pigment's **bias** from its **tinting strength** (how readily it changes white), **opacity** (how much of the underlying color it conceals) and **lightfastness** (resistance to fading). A strong, transparent color can overwhelm another without covering it. (pp. 15–17, 20–24)
 
-**Blues**
-- **French ultramarine** — warm, **red/violet bias**; strong, granulates in watercolour, excellent permanence. The standard "warm" blue.
-- **Cerulean blue** — cool, **green/yellow bias**; opaque, permanent. The standard "cool" blue.
-- **Phthalo blue (monestial)** — cool, green/yellow bias; *extremely* high tinting strength (add tiny amounts), transparent, intense.
-- **Cobalt blue** — neutral-cool, slight green bias; excellent grays with raw umber; expensive, permanent.
-- **Prussian blue** — cool, strong green bias; very powerful tinting strength.
+Paint names can conceal different pigment combinations. Compare Color Index designations on the label. The oil terre verte examples include both a single pigment and blends. The watercolor cadmium oranges also differ across makers. Shade and intensity can vary even within a familiar name, as with sap green. (pp. 22–23, 27)
 
-**Greens** (as convenience colors)
-- **Viridian** — cool, blue-green; transparent; the "standard green" base.
-- **Phthalo green** — cool, blue bias; even more intense than viridian; use sparingly.
-- **Sap green** — warm-neutral, yellow-olive; the most adaptable green, mixes across the palette.
-- **Hooker's green** — warm-neutral, yellow-brown; natural-looking; deep greens with reds.
-- **Oxide of chromium / terre verte** — muted, gray/olive greens; terre verte is a classic skin underpaint.
+| Color family | Distinctions that change the trial (pp. 15–17, 27) |
+|---|---|
+| Reds | Warm, opaque cadmium red leans orange. Cool, transparent alizarin crimson leans blue and glazes well, with permanence concerns. Permanent rose offers another strong, cool, transparent red. |
+| Yellows | Cadmium lemon is a cool yellow. Deeper cadmium yellows approach orange. Yellow ocher has comparatively low tinting strength. |
+| Blues | French ultramarine leans red and has considerable tinting strength. Cerulean leans green, covers well and is easier to control. Phthalo blue is much stronger. Both ultramarine and cerulean can granulate in watercolor. |
+| Greens and earths | Phthalo green can overwhelm a mix even more readily than transparent viridian. Sap green plus reds supplies quiet greens and browns. Cool raw umber approaches burnt umber with alizarin and a little ultramarine. |
 
-**Earths** — raw umber (cool, transparent, great mixer), burnt umber (warm, opaque), raw/burnt sienna (warm, transparent/semi), Vandyke brown (very dense, hard to shift).
+## §3. Clean and muted secondaries
 
-**Whites** — titanium (bright, opaque, slow oil dryer), zinc/Chinese white (less opaque, good for glazing), flake/Cremnitz white (lead-based, fast-drying, **toxic**, oils only).
+The nearer the biases lean toward one another, the stronger the secondary generally becomes. Keeping warm and cool alternatives for each primary expands the choice. Near-balanced primary hues can also give a useful range with fewer colors. (pp. 15–16)
 
-**Blacks** — ivory black (brownish undertone, slow oil dryer), mars/lamp/carbon blacks.
+- **Violet.** Contrast alizarin crimson plus ultramarine with cadmium red plus cerulean. The former pair leans toward violet and produces a stronger version. In watercolor, quinacridone red also gives strong violets with either of those blues. The red changes the result. (pp. 15, 62–63)
+- **Green.** In oils compare cadmium lemon and cadmium yellow across the same green. Lemon makes the sharper result. Cadmium yellow deep takes terre verte, chromium oxide or Prussian green toward olive. In watercolor, red added to sap or Hooker's green gives a deep green, while transparent terre verte moves through light gray toward pink-gray. (pp. 36–37, 68–69)
+- **Orange.** In acrylics, compare cadmium red and alizarin added to azo yellow orange. Cadmium red intensifies it while alizarin deepens and dulls the group. In gouache, try cadmium red with golden yellow for a bright orange. The starting yellow matters even with the same red. (pp. 48–49, 82–83)
 
-**Grays** — Payne's gray (deep neutral dark, no strong warm/cool bias), Davy's gray (light, transparent).
+## §4. Neutrals, grays and darks
 
-## §3. Clean vs. Muddy Secondaries (the central rule)
+Complementaries beside one another can intensify each other's appearance. Physically mixing in a complement subdues saturation. A shade darkens a hue through a dark color or its complement. Black can also change the hue substantially. (pp. 14–17)
 
-**Clean, intense secondaries** come from mixing the two primaries whose biases lean *toward* the target secondary (no hidden third primary). **Muddy secondaries** come from primaries whose biases lean *away* from each other, dragging in the third primary.
+- **For a colored gray**, try raw umber with ultramarine or cerulean in watercolor. In gouache cobalt blue plus raw umber gives a useful gray. In acrylics the palette blues push raw umber toward gray as their share rises. (pp. 58–59, 74–75, 86–87)
+- **For a soft pink**, compare watercolor Davy's gray with alizarin crimson against the other blacks and grays in the spread. The light, transparent gray gives dull pink where darker alternatives make deep purples. (pp. 76–77)
+- **For dark foliage**, ivory black can work well with greens in oil. Black with yellows also gives olives. In contrast, continued black additions eventually deaden the featured watercolor reds. The desired hue and starting material determine whether the shift helps. (pp. 36–37, 44–45, 62–63, 139)
 
-- **Clean violet:** alizarin crimson (blue-biased red) + ultramarine (red-biased blue). Quinacridone red + ultramarine/cobalt also strong. *Dull violet:* cadmium red (orange bias) + cerulean (green bias) → gray-brown.
-- **Clean green:** lemon yellow (blue/green bias) + cerulean or phthalo blue (green bias) → bright/acidic. Lemon + viridian also clean. *Natural/quieter green:* cadmium yellow + ultramarine. *Dull/olive:* cadmium yellow (orange bias) + ultramarine (red bias).
-- **Clean orange:** cadmium red (orange bias) + cadmium yellow (red/orange bias). *Dull orange:* alizarin crimson (blue bias) + cadmium yellow → brownish.
-- Book's own line: "a stronger, more intense violet is made if alizarin crimson (blue bias) is mixed with ultramarine (red bias), than if cadmium red (orange bias) is mixed with cerulean blue (green bias)."
-- Viridian + **warm** reds → **brown**; viridian + **cool** reds (alizarin, quinacridone) → fine purples.
+## §5. Tints, shades and the white charts
 
-## §4. Neutrals, Grays, and Darks
+Each column starts from the color shown above it. Read four bars downward. Identify what changes before comparing lightness. (pp. 126–133)
 
-- **Neutrals/grays from complements:** add a touch of a color's complement to subdue ("knock back") its chroma without going to black. E.g., cadmium red + phthalo green → dark gray (then + white for a gray range); permanent rose + mid green → neutral brown-gray.
-- **Rich darks without tube black:** ultramarine + burnt umber (warm near-black); alizarin + viridian (deep neutral, classic watercolour "black"); ultramarine + burnt sienna; indigo + burnt sienna; sap green + ivory black (forest dark).
-- **Knock-back moves:** dull a red with a touch of green; a blue with a touch of orange; a yellow with a touch of violet.
-- **Avoid darkening with black** when possible — black deadens and shifts hue (yellow→olive, red→brown). Prefer a complement, a darker same-hue, or a transparent dark (raw umber, Payne's gray).
+| Medium | What produces the lighter passage |
+|---|---|
+| Oil and acrylic | Increasing additions of white. Titanium has strong covering power. Zinc is less opaque. Titanium white in oil dries slowly. (pp. 126–127) |
+| Watercolor | Compare the upper series, increasing water, with the lower series, increasing Chinese white. Dilution admits more reflected light from the paper. Chinese white makes body color and changes opacity. The watchpoint favors consistency within a painting because combining the two treatments can disappoint. (pp. 128–129) |
+| Gouache | White is the usual way to lighten a mixture. Water can also lighten it, with different coverage. (pp. 130–131) |
+| Soft pastel | White scumbled with increasing pressure changes the mark. A ready-made lighter stick or a change in pressure can reduce the need to add white. (pp. 17, 130–131) |
+| Pencil and ink | The pencil chart increases white-pencil pressure over existing color. Lighter initial pressure often works better by leaving paper visible. White ink reduces transparency. In the darkest ink mixes it can separate and leave patches. (pp. 132–133) |
 
-## §5. Tints, Shades, Tones
+## §6. Medium-specific behavior
 
-- **Tint** = + white (oil/acrylic/gouache) or + water (watercolour, paper shows through). **Shade** = + black or + complement. **Tone** = relative lightness/darkness; also a color + gray. **Value** = synonym for tone.
-- Adding white reduces transparency and can read **chalky** (e.g., cadmium red + titanium white → opaque pink). Transparent colors (alizarin) tint more subtly.
-- **Blues + white shift:** ultramarine (red/violet bias) + white drifts toward **lavender/lilac**; cerulean + white stays a cleaner pale blue. Phthalo's tinting strength dominates white mixes — add it in tiny amounts.
-- **Watercolour:** for transparent washes, lighten by dilution with clean water so the paper contributes more light. White introduces body colour and changes opacity. Choose or combine these approaches deliberately for the desired surface; compare a test swatch rather than treating mixed handling as forbidden.
-- **Pastel:** manufacturers supply numbered tint/shade ranges (low = light, mid = purest, high = dark); pressure also lightens/darkens.
+| Medium and chart pages | Mixing action and point of failure |
+|---|---|
+| **Oils**, 30–45 | Thorough brush or knife mixing produces a more uniform color. Partial mixing leaves broken streaks. Thin glazes over another color and adjacent unmixed touches also mix optically. Raw umber dries faster than ivory black or viridian. |
+| **Acrylics**, 46–61 | Use brush or knife for physical mixtures. Rapid drying suits successive glazes. Strong dioxazine and quinacridone violets may need substantial additions to shift perceptibly. |
+| **Watercolors**, 62–77 | Compare a palette mixture with two thin washes overlaid wet on dry. Clean water protects color purity. Staining colors can resist lifting and coarse pigments can produce texture. Manganese violet and cobalt violet both tend to granulate. |
+| **Gouache**, 78–93 | Thick paint covers, while a thin wet-on-dry layer can glaze. Some grays contain added white that can leave visible watermarks and uneven dry patches. |
+| **Soft pastels**, 94–109 | Blend directly on the support or leave distinct marks to merge in the eye. Medium or heavy scumbling readily overwhelms the gray sticks in the chart. |
+| **Pencils**, 110–125, upper | Leave room for the next layer. A dense first covering limits further mixing. Heavy madder over deep cobalt gives violet. |
+| **Inks**, 110–125, lower | Combine inks physically or overlay dry washes. Scarlet added to ultramarine gives a strong violet. Black ink has very high tinting strength. |
 
-## §6. Medium-Specific Behavior
+Technique and pigment notes accompany these charts on pp. 20–21 and 27–29.
 
-- **Oils:** physical palette mixing; thick (impasto) or thin (glaze, which mixes optically with layers below); slow-drying (ivory black, titanium white slowest; lead whites fast). Transparent pigments glaze, opaque pigments cover. Lead/cadmium/chrome colors have toxicity cautions.
-- **Acrylics:** mix like oils but **fast-drying** (great for layered glazes); thin with water for washes; dries slightly **darker** than it looks wet — account for this. Staining colors (phthalo, quinacridone) resist correction.
-- **Watercolours:** transparency paramount; lighten with water; overlay transparent washes wet-on-dry (optical mixing). Granulating pigments (ultramarine, manganese/cobalt violet) texture washes; staining pigments (alizarin, phthalo) won't lift once dry.
-- **Gouache:** opaque by nature; can go opaque *or* be thinned like watercolour; lighten with water *or* white; can show **watermarks** and dries lighter than it looks wet.
-- **Soft pastel:** **cannot mix on a palette** — layer/scumble on paper; optical mixing via strokes; strong pigments overpower light ones.
-- **Colored pencil:** essentially **no physical mixing** — build optical mixes in layers; lighten by *less pressure* (let paper show) rather than white over-layering; avoid laying one color too dense before working another over it.
-- **Inks:** behave like watercolour; very high tinting strength in blacks.
+## §7. Subject mixes
 
-## §7. Target-Color Recipes
+Choose the smallest useful palette for the light, key and surface of the subject. The following choices belong to the pictured studies. (pp. 134–141)
 
-- **Skin (cool, watercolour):** alizarin + cadmium lemon + raw umber base; shadows deepened with Payne's gray + a touch of phthalo/ivory black.
-- **Skin (warm, acrylic/oil):** cadmium red + cadmium yellow + burnt umber + ultramarine; lighten with white; shadows = ultramarine added.
-- **Foliage greens:** spring/acidic = lemon yellow + viridian/phthalo/cerulean; natural mid = cadmium yellow + viridian/Hooker's/sap; olive = cad yellow deep + terre verte / oxide of chromium / Prussian blue; forest = cadmium red + Hooker's green, or sap green + ivory black; sap green is the most adaptable.
-- **Skies:** summer = light cerulean wash; deep = phthalo washes; winter/cool = phthalo blue + Payne's gray + raw umber; snow shadow = stronger phthalo blue.
-- **Shadows:** cool = ultramarine/phthalo + a touch of warm or Payne's gray; neutral = ultramarine + raw umber; warm dark = ultramarine + burnt umber.
-- **Browns/earths:** ochre = cad yellow light + raw umber; burnt-umber substitute = raw umber + alizarin + a little ultramarine; chestnut = cad yellow + Venetian red; sepia-ish = alizarin + burnt umber.
-- **Grays:** neutral = cad red + phthalo green (+ white/water); cool = cerulean or ultramarine + raw umber; warm = raw umber + ultramarine + white; cobalt + raw umber gives excellent grays.
+| Subject | Relationship to preserve |
+|---|---|
+| Winter watercolor, p. 134 | Crisp morning light sets white snow against phthalo blue shadows of different strengths. Light cerulean sky, yellow ocher with phthalo for distant greens, and Payne's gray with raw umber for trees keep distinct roles. Evening light can turn snow pink or orange. |
+| Spring pastel, p. 135 | Fresh acidic greens and yellows stay distinct through direct marks and little blending. The cool green support ties them together. |
+| Summer watercolor, p. 136 | Intense light can wash out a scene. Compare the pale, hazy midday passages with the stronger darks. Highlights and shadows both lose detail. |
+| Fall oil, p. 137 | Saturated warm foliage meets a cobalt-and-white sky. Darken chromium oxide with Payne's gray, raw umber and cadmium red. Reserve hints of cool violet for deep shade. |
+| High-key watercolor, p. 138 | Phthalo blue, cadmium red and cadmium yellow suffice. Reduce darks and detail. Let white paper suggest reflected light and lighten the tower near the sun. |
+| Low-key oil, p. 139 | Group the dark shapes against a lighter field. Sap green and ivory black establish the trees, white lifts their lighter planes and cadmium red punctuates the tulips. |
+| Cool watercolor portrait, p. 140 | Hard edges, high contrast and blue-gray shadows cool the skin. Alizarin, cadmium lemon and raw umber make the lighter passages. Deepen with Payne's gray and traces of phthalo blue or ivory black. |
+| Warm acrylic portrait, p. 141 | Multiple lights soften edges and narrow tonal intervals. Cadmium red and yellow, burnt umber and ultramarine make the deeper skin colors. Warm neutrals carry the light into the almost-white shirt. |
 
-## §8. Common Problems & Fixes
+## §8. Common problems
 
-| Problem | Cause | Fix |
-|---|---|---|
-| Muddy secondary | Two primaries' biases bring in the third primary | Use primaries whose biases lean *toward* the target secondary |
-| Violet goes gray | Cadmium red (orange) + cerulean (green) | Switch to alizarin + ultramarine |
-| Green goes olive | Warm yellow + warm blue | Use a cool yellow (lemon) + a green-biased blue |
-| Orange goes brown | Cool red (alizarin) in the mix | Use cadmium red + cadmium yellow |
-| Color deadened | Black added to darken | Darken with complement, darker same-hue, or Payne's gray |
-| One pigment dominates | Phthalo/Prussian/dioxazine very high tinting strength | Add them in tiny amounts to the weaker color |
-| Chalky tint | Too much opaque white | Use transparent (zinc) white; reduce white; keep a transparent component |
-| Washes muddy (watercolour) | Dirty mixing water | Change to clean water |
-| Unwanted granulation | Ultramarine/manganese/cobalt violet | Use cobalt or cerulean instead |
-| Can't correct (watercolour) | Staining pigment dried in | Plan staining colors carefully; use non-staining where corrections likely |
-
----
-
-*All content distilled from Sidaway, *The Color Mixing Bible* (2002). Named pigments are behavioral examples, not brand guarantees; a watercolour mix is not an oil mix is not a screen blend, so always anchor to the user's medium.*
+| Symptom | Compare before changing the palette |
+|---|---|
+| Bright secondary keeps dulling | Check both undertones in a thin application. Compare the same target with the alternative primary pair. (§§2–3) |
+| Bright mix needs muting yet loses too much light | Compare a complement with an earth color. In the watercolor red chart, raw umber subdues the reds without appreciable darkening. (pp. 62–63) |
+| A dark swallows the base | Check its tinting strength. Compare the first stage with the third before increasing the addition. (§§1–2, 6) |
+| Pale passage loses luminosity | Identify whether it needs less pigment, more visible paper or a covering white. (§5) |
+| Portrait temperature seems wrong despite the pigments | Compare shadow edges, tonal spacing and reflected color across the two portraits. (§7) |
