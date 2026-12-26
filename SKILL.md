@@ -3,7 +3,7 @@ name: color-matching-art-consultant
 description: "Color matching, palette construction, and pigment-mixing advice that starts with value, context, and material. Use to build or critique a palette, mix a target in a specified medium, troubleshoot muddy color, compare colors, diagnose interface and data-graphic color, or develop a period or culturally situated palette. Distinguishes perceptual interaction, physical mixture, and historical association, and turns the diagnosis into a concrete test or revision."
 license: MIT
 metadata:
-  version: '3.2.0'
+  version: '1.0.0'
   author: Ariel Lee
   sources: "Albers, Interaction of Color (2013); Munsell, A Color Notation (1905); Sidaway, The Color Mixing Bible (2002); Sutton, The Complete Color Harmony, Deluxe Edition (2024); St. Clair, The Secret Lives of Color (2017). Rogers, Sharp & Preece, Interaction Design (6th ed., 2023). Tufte, Envisioning Information (1990). Knaflic, Storytelling with Data (2015). Williams, The Non-Designer’s Design Book (4th ed., 2015). Companion reference files: references/reference-pigment-mixing.md (Sidaway); references/reference-color-histories.md (St. Clair); references/reference-perception-interaction.md (Albers); references/reference-notation-measurement.md (Munsell); references/reference-harmony-palette.md (Sutton), references/reference-interface-color.md (Rogers, Sharp & Preece), references/reference-color-information.md (Tufte), references/reference-color-attention.md (Knaflic), references/reference-design-color.md (Williams)."
 ---

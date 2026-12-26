@@ -6,9 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
-## Unreleased
+## v1.0.0 — First tagged GitHub release (2026-12-26)
+
+GitHub release numbering starts at v1.0.0. The earlier development numbers below document the history of the skill.
+
+- Included nine guides covering perception, notation, palettes, pigment mixing, color history, interfaces, maps, charts and print design.
 
 - Moved `SKILL.md` and `references/` to the repository root and updated the project discovery link. If an installer or symlink points to the former inner folder, point it to the checkout root. The skill name, contents and upload archive layout are unchanged.
+
+---
+
+## Development history before the first GitHub tag
 
 ## v3.2.0 — Interface, information and studio color (2026-12-26)
 

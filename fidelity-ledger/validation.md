@@ -1,10 +1,10 @@
-# Validation · 3.2.0
+# Validation · 1.0.0
 
-## Repository layout after 3.2.0
+## Release layout
 
-The [core](../SKILL.md) and [nine references](../references/) now live at the repository root. The project symlink `.agents/skills/color-matching-art-consultant` resolves to that root. The upload archive retains the skill name as its top-level directory. The ten runtime files are byte-for-byte identical to 3.2.0.
+The [core](../SKILL.md) and [nine references](../references/) now live at the repository root. The project symlink `.agents/skills/color-matching-art-consultant` resolves to that root. The upload archive retains the skill name as its top-level directory. Compared with the last development snapshot, only the version field changed in the core. All nine reference files are byte-for-byte identical.
 
-## Checks recorded for 3.2.0
+## Checks recorded for development version 3.2.0
 
 The original checks used the nested package layout. All nine references appear in the loading table and metadata, with one primary task row each. Local Markdown paths, section fragments and the cross-file section references in the existing guides resolve. The README diagrams were matched to the actual runtime layout, source roles and workflow in source form. All three diagrams also rendered in a local Mermaid 11 check. Separate Books-to-Skill-Refs scans of the core and reference directory produced no injection-pattern findings.
 

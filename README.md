@@ -13,7 +13,7 @@ This repository provides that consulting approach as an Agent Skill for painting
 **Medium and context → value structure → color relationships → trial.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-3.2.0-green.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.0-green.svg)](CHANGELOG.md)
 [![Type: Agent Skill](https://img.shields.io/badge/type-agent%20skill-8A2BE2.svg)](#installation)
 
 [Workflow](#how-it-works) · [Use cases](#use-it-for) · [Install](#installation) · [Examples](#example-requests) · [Repository map](#repository-layout) · [Sources](#sources-and-their-responsibilities) · [Validation](#coverage-and-validation)
@@ -214,7 +214,7 @@ Williams offers reliable starting families on a wheel. Albers challenges the pro
 
 ## Coverage and validation
 
-The [source audit](fidelity-ledger/coverage-audit.md) identifies the six books revisited for version 3.2.0 and the illustrations and tables checked in their original PDFs. The references contain selective original distillations. The [validation record](fidelity-ledger/validation.md) distinguishes repository and editorial checks from the unrun behavioral comparison. The review involved no physical paint trials, calibrated color measurements or accessibility certification.
+The [source audit](fidelity-ledger/coverage-audit.md) identifies the six books revisited for the v1.0.0 release and the illustrations and tables checked in their original PDFs. The references contain selective original distillations. The [validation record](fidelity-ledger/validation.md) distinguishes repository and editorial checks from the unrun behavioral comparison. The review involved no physical paint trials, calibrated color measurements or accessibility certification.
 
 ### Versioning
 

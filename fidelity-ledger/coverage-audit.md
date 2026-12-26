@@ -1,4 +1,4 @@
-# Source and coverage audit · 3.2.0
+# Source and coverage audit · 1.0.0
 
 Six books were revisited for the color decisions below. The four new references derive from source editions, independently of any other expert. The existing Munsell, Sutton and St. Clair modules retain their previous coverage. Two application notes in Munsell and Sutton were qualified using Albers pp. 41 and 61–62 (PDF 56 and 76–77) and Sidaway’s paint comparisons. The editorial limits concern actual neutralization versus wheel position and edge vibration versus competing accents. The three legacy books were not re-extracted. All six editions inspected, their references and the revised [expert core](../SKILL.md) are in English. The consultant keeps its existing response-language convention.
 
